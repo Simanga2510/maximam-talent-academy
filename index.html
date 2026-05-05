@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maximum Talent Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-black text-white font-sans">
+    <!-- NAVBAR (RESPONSIVE FIXED) -->
+    <header
+      class="flex justify-between items-center px-6 py-4 border-b border-yellow-500 relative"
+    >
+      <!-- LOGO -->
+      <div class="flex items-center space-x-2">
+        <img src="img/logo.png" alt="Logo" class="w-10 h-10 object-contain" />
+        <span class="text-yellow-400 font-bold text-sm md:text-base">
+          MAXIMUM TALENT ACADEMY
+        </span>
+      </div>
+
+      <!-- DESKTOP MENU -->
+      <nav class="hidden md:flex space-x-6 text-sm">
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#register">Register</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- MOBILE BUTTON -->
+      <button id="menuBtn" class="md:hidden text-yellow-400 text-2xl">
+        ☰
+      </button>
+
+      <!-- MOBILE MENU -->
+      <div
+        id="mobileMenu"
+        class="hidden absolute top-full left-0 w-full bg-black border-t border-gray-700 flex flex-col space-y-4 p-4 md:hidden"
+      >
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#register">Register</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <!-- HERO -->
+    <section
+      class="grid md:grid-cols-2 gap-8 items-center px-6 py-16 bg-gradient-to-r from-black to-gray-900"
+    >
+      <!-- TEXT -->
+      <div class="text-center md:text-left">
+        <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-4">
+          Build Skills. Create Income.
+        </h2>
+
+        <p class="text-gray-300 mb-6">
+          Empowering youth with practical, income-generating skills.
+        </p>
+
+        <a
+          href="#register"
+          class="inline-block bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold"
+        >
+          Get Started
+        </a>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="flex justify-center md:justify-end">
+        <img
+          src="img/image1.png"
+          alt="Students learning"
+          class="w-full max-w-sm md:max-w-full h-auto max-h-[300px] md:max-h-[400px] object-contain rounded-2xl shadow-lg"
+        />
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="px-6 py-16">
+      <h2 class="text-3xl font-bold text-yellow-400 mb-8 text-center">
+        Courses Offered
+      </h2>
+
+      <div
+        class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 text-center"
+      >
+        <div class="bg-gray-900 p-4 rounded">Hairdressing</div>
+        <div class="bg-gray-900 p-4 rounded">Barbering</div>
+        <div class="bg-gray-900 p-4 rounded">Manicure & Pedicure</div>
+        <div class="bg-gray-900 p-4 rounded">Interior Decoration</div>
+        <div class="bg-gray-900 p-4 rounded">Landscaping</div>
+
+        <div class="bg-gray-900 p-4 rounded">Catering</div>
+        <div class="bg-gray-900 p-4 rounded">Make-up Artistry</div>
+        <div class="bg-gray-900 p-4 rounded">Candle Making</div>
+        <div class="bg-gray-900 p-4 rounded">Farming</div>
+        <div class="bg-gray-900 p-4 rounded">Cleaning Services</div>
+
+        <div class="bg-gray-900 p-4 rounded">Nursery Management</div>
+        <div class="bg-gray-900 p-4 rounded">Hair Products Manufacturing</div>
+        <div class="bg-gray-900 p-4 rounded">Soap Making & Recycling</div>
+        <div class="bg-gray-900 p-4 rounded">Funeral Parlour Operations</div>
+        <div class="bg-gray-900 p-4 rounded">Epoxy Flooring</div>
+
+        <div class="bg-gray-900 p-4 rounded">Modern Paving Skills</div>
+        <div class="bg-gray-900 p-4 rounded">
+          Invisible Washing Lines Installation
+        </div>
+        <div class="bg-gray-900 p-4 rounded">Baking Courses</div>
+        <div class="bg-gray-900 p-4 rounded">Ice Molds Production</div>
+        <div class="bg-gray-900 p-4 rounded">Caregiving</div>
+      </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section id="register" class="px-6 py-16">
+      <h2 class="text-3xl font-bold text-yellow-400 mb-8 text-center">
+        Register Now
+      </h2>
+
+      <!-- TOAST -->
+      <div
+        id="toast"
+        class="fixed top-5 right-5 hidden bg-green-600 text-white px-6 py-3 rounded-lg shadow-lg"
+      >
+        ✅ Thank you! Registration submitted successfully.
+      </div>
+
+      <!-- FORM -->
+      <form id="regForm" class="max-w-5xl mx-auto bg-gray-900 p-6 rounded-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <input
+            name="fullName"
+            type="text"
+            placeholder="Full Name"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="phone"
+            type="tel"
+            placeholder="Phone Number"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+
+          <select
+            name="gender"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          >
+            <option value="">Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+
+          <input
+            name="email"
+            type="email"
+            placeholder="Email Address"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="nationality"
+            type="text"
+            placeholder="Nationality"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="idNumber"
+            type="text"
+            placeholder="ID Number"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+
+          <label class="text-gray-300 text-sm mb-1 block">
+            Date of Birth
+          </label>
+
+          <input
+            name="dob"
+            type="date"
+            required
+            class="w-full p-3 bg-black border border-gray-700 rounded text-white"
+          />
+
+          <select
+            name="maritalStatus"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          >
+            <option value="">Marital Status</option>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Divorced</option>
+          </select>
+
+          <input
+            name="postalAddress"
+            type="text"
+            placeholder="Postal Address"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="residentialAddress"
+            type="text"
+            placeholder="Residential Address"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+
+          <input
+            name="nextOfKin"
+            type="text"
+            placeholder="Next of Kin"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="nextOfKinPhone"
+            type="tel"
+            placeholder="Next of Kin Phone"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+
+          <input
+            name="educationLevel"
+            type="text"
+            placeholder="Level of Education"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="schoolName"
+            type="text"
+            placeholder="School Name"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+          <input
+            name="levelReached"
+            type="text"
+            placeholder="Level Reached"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+
+          <input
+            name="year"
+            type="number"
+            placeholder="Year"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          />
+
+          <select
+            name="language"
+            required
+            class="p-3 bg-black border border-gray-700 rounded"
+          >
+            <option value="">Language</option>
+            <option>Siswati</option>
+            <option>English</option>
+          </select>
+
+          <select
+            name="course"
+            required
+            class="p-3 bg-black border border-gray-700 rounded col-span-1 md:col-span-2 lg:col-span-3"
+          >
+            <option value="">Select Course</option>
+            <option>Hairdressing</option>
+            <option>Barbering</option>
+            <option>Manicure & Pedicure</option>
+            <option>Interior Decoration</option>
+            <option>Landscaping</option>
+            <option>Catering</option>
+            <option>Make-up Artistry</option>
+            <option>Candle Making</option>
+            <option>Farming</option>
+            <option>Cleaning Services</option>
+            <option>Nursery Management</option>
+            <option>Hair Products Manufacturing</option>
+            <option>Soap Making & Recycling</option>
+            <option>Funeral Parlour Operations</option>
+            <option>Epoxy Flooring</option>
+            <option>Modern Paving Skills</option>
+            <option>Invisible Washing Lines Installation</option>
+            <option>Baking Courses</option>
+            <option>Ice Molds Production</option>
+            <option>Caregiving</option>
+          </select>
+        </div>
+
+        <button
+          class="w-full mt-6 bg-yellow-400 text-black py-3 rounded-lg font-bold"
+        >
+          Submit Registration
+        </button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <!-- FOOTER -->
+    <footer
+      class="bg-gray-900 text-gray-300 px-6 py-12 border-t border-gray-800"
+    >
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-sm"
+      >
+        <!-- COLUMN 1 -->
+        <div class="text-center md:text-left">
+          <h3 class="text-yellow-400 font-bold text-lg mb-3">
+            THE MAXIMUM TALENT ACADEMY
+          </h3>
+
+          <p>P.O. Box 9, Mbabane</p>
+
+          <p class="mt-2">
+            Tikhetsele Annex, Plot No: 357,<br />
+            Mdada Street
+          </p>
+        </div>
+
+        <!-- COLUMN 2 -->
+        <div class="text-center md:text-left">
+          <h3 class="text-yellow-400 font-semibold mb-3">Contact</h3>
+
+          <p>
+            (+268) 76615126<br />
+            (+268) 79915126<br />
+            (+268) 3402 2066
+          </p>
+
+          <p class="mt-2">
+            <span class="text-white font-semibold">Email:</span><br />
+            <a
+              href="mailto:titimathabela@gmail.com"
+              class="hover:text-yellow-400"
+            >
+              titimathabela@gmail.com
+            </a>
+          </p>
+        </div>
+
+        <!-- COLUMN 3 -->
+        <div class="text-center md:text-left">
+          <h3 class="text-yellow-400 font-semibold mb-3">Quick Links</h3>
+
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-yellow-400">Home</a></li>
+            <li>
+              <a href="#courses" class="hover:text-yellow-400">Courses</a>
+            </li>
+            <li>
+              <a href="#register" class="hover:text-yellow-400">Register</a>
+            </li>
+            <li>
+              <a href="#contact" class="hover:text-yellow-400">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- BOTTOM BAR -->
+      <div
+        class="text-center mt-10 text-gray-300 text-xs bg-black/50 py-3 rounded-lg"
+      >
+        © 2026 Maximum Talent Academy. All rights reserved.
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbyHXbllQaXkQxrsKFM5m2eYfDi5cvPjeIVgTcMC3t85pJT5fIv0hJn3TPP3Hl9yz3pAqA/exec";
+
+      document
+        .getElementById("regForm")
+        .addEventListener("submit", async function (e) {
+          e.preventDefault();
+
+          const formData = new FormData(this);
+          const data = {};
+          formData.forEach((value, key) => (data[key] = value));
+
+          await fetch(scriptURL, {
+            method: "POST",
+            body: JSON.stringify(data),
+          });
+
+          document.getElementById("toast").classList.remove("hidden");
+
+          setTimeout(() => {
+            document.getElementById("toast").classList.add("hidden");
+          }, 3000);
+
+          this.reset();
+        });
+
+      // MOBILE MENU
+      document.getElementById("menuBtn").addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
